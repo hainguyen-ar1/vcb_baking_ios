@@ -1,0 +1,30 @@
+PODS:
+  - Flutter (1.0.0)
+  - FlutterPluginRegistrant (0.0.1):
+    - Flutter
+    - path_provider_foundation
+  - path_provider_foundation (0.0.1):
+    - Flutter
+    - FlutterMacOS
+
+DEPENDENCIES:
+  - Flutter (from `../vcb_module/.ios/Flutter`)
+  - FlutterPluginRegistrant (from `../vcb_module/.ios/Flutter/FlutterPluginRegistrant`)
+  - path_provider_foundation (from `../vcb_module/.ios/.symlinks/plugins/path_provider_foundation/darwin`)
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: "../vcb_module/.ios/Flutter"
+  FlutterPluginRegistrant:
+    :path: "../vcb_module/.ios/Flutter/FlutterPluginRegistrant"
+  path_provider_foundation:
+    :path: "../vcb_module/.ios/.symlinks/plugins/path_provider_foundation/darwin"
+
+SPEC CHECKSUMS:
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  FlutterPluginRegistrant: dfff2d06374ef984125fd7bf4cb4690645c48459
+  path_provider_foundation: bb55f6dbba17d0dccd6737fe6f7f34fbd0376880
+
+PODFILE CHECKSUM: 8beea83e5de7f16ab524c334248f2fe093816d11
+
+COCOAPODS: 1.16.2

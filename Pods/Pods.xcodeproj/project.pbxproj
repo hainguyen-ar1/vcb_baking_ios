@@ -1,0 +1,1495 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		1EFDDC32A34D56D411E640A81DCD9E73 /* Flutter */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = B26E11467D023FA6CDCE36F75198812F /* Build configuration list for PBXAggregateTarget "Flutter" */;
+			buildPhases = (
+			);
+			dependencies = (
+			);
+			name = Flutter;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		3117F0E8D335B569D0C00457E30788EA /* FlutterPluginRegistrant-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 446421410A383525D10790FF469BD324 /* FlutterPluginRegistrant-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		34C933B1FAACB1FE3C313245D2A17FA6 /* Pods-vcb_baking_ios-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 0F1416376609C1F97B5C1C8247775ED8 /* Pods-vcb_baking_ios-dummy.m */; };
+		39B12017272A0D7B9597220C4E6F511E /* PathProviderPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 290D4F30D5FD7372C369C235EAF2DDDF /* PathProviderPlugin.swift */; };
+		4E0EA2B535D9C4E60E2CA79D6B56BA58 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F76D6C838B234F66A071E6292C75D6E9 /* PrivacyInfo.xcprivacy */; };
+		586BB635E8B949E49F18A4FBF1DA156A /* path_provider_foundation-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 35DEA99CAF70CEEC305893A5E8A5C035 /* path_provider_foundation-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7343EB1DE7629F76320FE6FE8230C609 /* Pods-vcb_baking_ios-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = C007F2989EB62E259B3901B16DBEB72C /* Pods-vcb_baking_ios-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9F4B7E73B3D6030AAD822BD03A029900 /* path_provider_foundation-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = C34C14BC1D8EF40AD30ADB1C6AA51731 /* path_provider_foundation-dummy.m */; };
+		A5574446FE851CC05FB5EA28093860D2 /* FlutterPluginRegistrant-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 942BC06D36CC7CE2ABAB9170CE8CFB08 /* FlutterPluginRegistrant-dummy.m */; };
+		AF6403090D538D39CE655BFBD4349AC7 /* messages.g.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A2FB31A86A6AC14D58555C820BD9778 /* messages.g.swift */; };
+		C1891E7CB02149A9BBC0EF114A29EEA1 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		CC81E9286B43531C4B59D0C97E09EE46 /* path_provider_foundation-path_provider_foundation_privacy in Resources */ = {isa = PBXBuildFile; fileRef = 3DBD4BADE27F8B91024E4B4B4DD75DB5 /* path_provider_foundation-path_provider_foundation_privacy */; };
+		E77B17F881795F528211BBEE43599BAC /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		F116B4A27C6C7A819EF12E0D57FCF4AC /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		FCD06BBE4C6C80EEBAB0CE9ADC10F0B5 /* GeneratedPluginRegistrant.h in Headers */ = {isa = PBXBuildFile; fileRef = AF9B113E8B7C9ED0BC25DD951621AA9F /* GeneratedPluginRegistrant.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		FF0C2225412F7594C89350BAD67CEC16 /* GeneratedPluginRegistrant.m in Sources */ = {isa = PBXBuildFile; fileRef = 23E46591F7EE76D75287BF795A4F11FD /* GeneratedPluginRegistrant.m */; settings = {COMPILER_FLAGS = "-w -Xanalyzer -analyzer-disable-all-checks"; }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1536190114FF5AF3624F01A5A9E85C56 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 83DAA8F43D74F8D51203DE23C7C3A3F5;
+			remoteInfo = FlutterPluginRegistrant;
+		};
+		44A3B323CA17DF3A2099D8971D594D7F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CACE6618E7996464E38687E13F67D945;
+			remoteInfo = "path_provider_foundation-path_provider_foundation_privacy";
+		};
+		54C3CE8988C37F4F63873834C60A5B7F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1EFDDC32A34D56D411E640A81DCD9E73;
+			remoteInfo = Flutter;
+		};
+		54EAA373EAB8A4CBC09934DFB4F7A010 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 56F581DDCB0A032454E604885E17AE3C;
+			remoteInfo = path_provider_foundation;
+		};
+		6F3058F77ADC0C1CCC807212E1F19700 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1EFDDC32A34D56D411E640A81DCD9E73;
+			remoteInfo = Flutter;
+		};
+		89DF472B0BDCE58F1BE65E89CE77DAD8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1EFDDC32A34D56D411E640A81DCD9E73;
+			remoteInfo = Flutter;
+		};
+		C89855C1BCEB4E6AD86E647A14815769 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 56F581DDCB0A032454E604885E17AE3C;
+			remoteInfo = path_provider_foundation;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0F1416376609C1F97B5C1C8247775ED8 /* Pods-vcb_baking_ios-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-vcb_baking_ios-dummy.m"; sourceTree = "<group>"; };
+		0F8D1E6DF850F9DE7AF18ECB05F29386 /* Pods-vcb_baking_ios.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-vcb_baking_ios.modulemap"; sourceTree = "<group>"; };
+		156A7D2377B0B8320818AADC0B93B3D8 /* path_provider_foundation-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "path_provider_foundation-prefix.pch"; sourceTree = "<group>"; };
+		1DD89A131BD64A055D7089A42764029D /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		1F13168B7B651B6D048E3D241B123A65 /* Pods-vcb_baking_ios-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-vcb_baking_ios-frameworks.sh"; sourceTree = "<group>"; };
+		23E46591F7EE76D75287BF795A4F11FD /* GeneratedPluginRegistrant.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = GeneratedPluginRegistrant.m; path = Classes/GeneratedPluginRegistrant.m; sourceTree = "<group>"; };
+		290D4F30D5FD7372C369C235EAF2DDDF /* PathProviderPlugin.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PathProviderPlugin.swift; path = "../../../../../../../../../../../.pub-cache/hosted/pub.dev/path_provider_foundation-2.5.1/darwin/path_provider_foundation/Sources/path_provider_foundation/PathProviderPlugin.swift"; sourceTree = "<group>"; };
+		2BE3FE0D6A86FEF7A9FECF784EAF3C78 /* path_provider_foundation.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = path_provider_foundation.podspec; path = "../../../../../../../../.pub-cache/hosted/pub.dev/path_provider_foundation-2.5.1/darwin/path_provider_foundation.podspec"; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		3392DEADB2DA2419C624F3ECDA8F73A2 /* Pods-vcb_baking_ios-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-vcb_baking_ios-acknowledgements.plist"; sourceTree = "<group>"; };
+		35DEA99CAF70CEEC305893A5E8A5C035 /* path_provider_foundation-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "path_provider_foundation-umbrella.h"; sourceTree = "<group>"; };
+		36AFAB697E7B759B656F6C4E0291F3BD /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; name = LICENSE; path = "../../../../../../../../.pub-cache/hosted/pub.dev/path_provider_foundation-2.5.1/LICENSE"; sourceTree = "<group>"; };
+		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		3DBD4BADE27F8B91024E4B4B4DD75DB5 /* path_provider_foundation-path_provider_foundation_privacy */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "path_provider_foundation-path_provider_foundation_privacy"; path = path_provider_foundation_privacy.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		446421410A383525D10790FF469BD324 /* FlutterPluginRegistrant-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "FlutterPluginRegistrant-umbrella.h"; sourceTree = "<group>"; };
+		4A2FB31A86A6AC14D58555C820BD9778 /* messages.g.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = messages.g.swift; path = "../../../../../../../../../../../.pub-cache/hosted/pub.dev/path_provider_foundation-2.5.1/darwin/path_provider_foundation/Sources/path_provider_foundation/messages.g.swift"; sourceTree = "<group>"; };
+		566009FD3B09D05EF6257C3457A5AB6E /* FlutterPluginRegistrant.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = FlutterPluginRegistrant.debug.xcconfig; sourceTree = "<group>"; };
+		5CD457BFA75E13A896AF1495E113E424 /* Pods-vcb_baking_ios-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-vcb_baking_ios-acknowledgements.markdown"; sourceTree = "<group>"; };
+		80CB10C6139B18AB13F8BA5098381915 /* Pods-vcb_baking_ios.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-vcb_baking_ios.release.xcconfig"; sourceTree = "<group>"; };
+		839C5DD59E459882A853A285647FF784 /* Pods-vcb_baking_ios.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-vcb_baking_ios.debug.xcconfig"; sourceTree = "<group>"; };
+		91409DFCDBA6D80284A71903BAA30347 /* ResourceBundle-path_provider_foundation_privacy-path_provider_foundation-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-path_provider_foundation_privacy-path_provider_foundation-Info.plist"; sourceTree = "<group>"; };
+		93EA4A0BEF31A1063F2E4F314073ADB3 /* FlutterPluginRegistrant-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "FlutterPluginRegistrant-Info.plist"; sourceTree = "<group>"; };
+		942BC06D36CC7CE2ABAB9170CE8CFB08 /* FlutterPluginRegistrant-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "FlutterPluginRegistrant-dummy.m"; sourceTree = "<group>"; };
+		9997154EB6411A2E2D333A9FB8BE3E5B /* path_provider_foundation.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = path_provider_foundation.modulemap; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A2251C4EE6AA3B8BAE95EE14BA2A6755 /* FlutterPluginRegistrant.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = FlutterPluginRegistrant.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		AE157A33FEF959A214796BFF348717F6 /* path_provider_foundation */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = path_provider_foundation; path = path_provider_foundation.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF9B113E8B7C9ED0BC25DD951621AA9F /* GeneratedPluginRegistrant.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = GeneratedPluginRegistrant.h; path = Classes/GeneratedPluginRegistrant.h; sourceTree = "<group>"; };
+		BAD410F3605B3FBEE15985A81C814BE8 /* FlutterPluginRegistrant-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "FlutterPluginRegistrant-prefix.pch"; sourceTree = "<group>"; };
+		C007F2989EB62E259B3901B16DBEB72C /* Pods-vcb_baking_ios-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-vcb_baking_ios-umbrella.h"; sourceTree = "<group>"; };
+		C2A2FB38885D8EB53AD02AB64DFA2A3A /* Flutter.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = Flutter.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		C34C14BC1D8EF40AD30ADB1C6AA51731 /* path_provider_foundation-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "path_provider_foundation-dummy.m"; sourceTree = "<group>"; };
+		C6930D1E18AA9B31146CE73C7786C86B /* Pods-vcb_baking_ios-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-vcb_baking_ios-Info.plist"; sourceTree = "<group>"; };
+		C946A83507C90AAA55B02CE02B95F886 /* Pods-vcb_baking_ios */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-vcb_baking_ios"; path = Pods_vcb_baking_ios.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		DA7554CDCECA00F1D086A9421E5443F0 /* FlutterPluginRegistrant.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = FlutterPluginRegistrant.release.xcconfig; sourceTree = "<group>"; };
+		DD811F1DA82ADDDDE1BA5052529584DE /* path_provider_foundation.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = path_provider_foundation.debug.xcconfig; sourceTree = "<group>"; };
+		DF7C6EBB9161EEF650EC12B4BB67E628 /* FlutterPluginRegistrant */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = FlutterPluginRegistrant; path = FlutterPluginRegistrant.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		E0D7EC4F36253B083CA2FC0C1A8D30A5 /* FlutterPluginRegistrant.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = FlutterPluginRegistrant.modulemap; sourceTree = "<group>"; };
+		EC259FB6F83CDAEF19C4FB68D667FC70 /* Flutter.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Flutter.debug.xcconfig; sourceTree = "<group>"; };
+		F2DC6A47AA1D61E049FBC3F9991EA3C4 /* Flutter.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Flutter.release.xcconfig; sourceTree = "<group>"; };
+		F76D6C838B234F66A071E6292C75D6E9 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = "../../../../../../../../../../../../.pub-cache/hosted/pub.dev/path_provider_foundation-2.5.1/darwin/path_provider_foundation/Sources/path_provider_foundation/Resources/PrivacyInfo.xcprivacy"; sourceTree = "<group>"; };
+		FCE046D81439B9AEEC71303084A63679 /* path_provider_foundation.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = path_provider_foundation.release.xcconfig; sourceTree = "<group>"; };
+		FE0366600FD023A024F3264E26AD5487 /* path_provider_foundation-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "path_provider_foundation-Info.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2A22BE3DCE0FDB917F67E41679108823 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F116B4A27C6C7A819EF12E0D57FCF4AC /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7A67C3291D759E96D5B5212BBA1E222D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C1891E7CB02149A9BBC0EF114A29EEA1 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BD1C8AE4509704AAB17EA06308B98472 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FBFF6C9CE2A7EDA45128A3F42B646CAC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E77B17F881795F528211BBEE43599BAC /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0450A17A0023E666BEE1BB57F3FA7CFA /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				B4805B4C388839A5F21D5ECDFEF7106A /* .. */,
+				3C56ADD113D1C0D895E91922448CB12E /* dev */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		08803B3B1A75B47A05F6D0B9EF781A07 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				914D84A5FBF2BAF96E4B1C840896634A /* Pods-vcb_baking_ios */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		1937B42CEC90C1290804D4A529C02BA0 /* .symlinks */ = {
+			isa = PBXGroup;
+			children = (
+				1A6845861955F3A98416BC0757401FB2 /* plugins */,
+			);
+			name = .symlinks;
+			path = .symlinks;
+			sourceTree = "<group>";
+		};
+		1A6845861955F3A98416BC0757401FB2 /* plugins */ = {
+			isa = PBXGroup;
+			children = (
+				9B35380EAE6436E3A83B2AEE54E80023 /* path_provider_foundation */,
+			);
+			name = plugins;
+			path = plugins;
+			sourceTree = "<group>";
+		};
+		1E13A44DCE94FC571B697AF13AF76CFE /* path_provider_foundation */ = {
+			isa = PBXGroup;
+			children = (
+				971DFF26703BBDCDA502D98B427BE5E1 /* Sources */,
+			);
+			name = path_provider_foundation;
+			path = path_provider_foundation;
+			sourceTree = "<group>";
+		};
+		1EB2B4C6B043CF7C1E664C04316B1FCD /* path_provider_foundation */ = {
+			isa = PBXGroup;
+			children = (
+				8CE4CB7B6ECD05351D3379D767425E3B /* darwin */,
+			);
+			name = path_provider_foundation;
+			path = path_provider_foundation;
+			sourceTree = "<group>";
+		};
+		1FA3D6F69F014AE7D7F5AF6928B926D4 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				C2A2FB38885D8EB53AD02AB64DFA2A3A /* Flutter.podspec */,
+				1DD89A131BD64A055D7089A42764029D /* README.md */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		26532253FDB114AEC38E17E160762AA4 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				88CDD8AB4325940A624DFD51A86D436E /* path_provider_foundation */,
+			);
+			name = Sources;
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		33B6CACF1695869C7F2F7099698FF8E7 /* .symlinks */ = {
+			isa = PBXGroup;
+			children = (
+				709EDFC7D730AEC3DFC2347307957BEB /* plugins */,
+			);
+			name = .symlinks;
+			path = .symlinks;
+			sourceTree = "<group>";
+		};
+		366775C90F631E059A1F1567B537761E /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				577EA4762FD2587391A0E6F6DB6A0EFB /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		3C56ADD113D1C0D895E91922448CB12E /* dev */ = {
+			isa = PBXGroup;
+			children = (
+				485A798A5FDF2AA2D994FD504C1AB1E6 /* tasco */,
+			);
+			name = dev;
+			path = dev;
+			sourceTree = "<group>";
+		};
+		485A798A5FDF2AA2D994FD504C1AB1E6 /* tasco */ = {
+			isa = PBXGroup;
+			children = (
+				6EFAD1B50F45052FB04DFF8ADCE9E982 /* vcb_module */,
+			);
+			name = tasco;
+			path = tasco;
+			sourceTree = "<group>";
+		};
+		4DA4FDB929E7449C86B90A28D00600A0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DF7C6EBB9161EEF650EC12B4BB67E628 /* FlutterPluginRegistrant */,
+				AE157A33FEF959A214796BFF348717F6 /* path_provider_foundation */,
+				3DBD4BADE27F8B91024E4B4B4DD75DB5 /* path_provider_foundation-path_provider_foundation_privacy */,
+				C946A83507C90AAA55B02CE02B95F886 /* Pods-vcb_baking_ios */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		50A1B0057CF0F70DB47B4980CFED6D16 /* FlutterPluginRegistrant */ = {
+			isa = PBXGroup;
+			children = (
+				AF9B113E8B7C9ED0BC25DD951621AA9F /* GeneratedPluginRegistrant.h */,
+				23E46591F7EE76D75287BF795A4F11FD /* GeneratedPluginRegistrant.m */,
+				71A59BBFE9BC480E8FF4054EC42E9E03 /* Pod */,
+				B2AE9642FC6EB30EEE5DFE253B7ABC46 /* Support Files */,
+			);
+			name = FlutterPluginRegistrant;
+			path = ../../vcb_module/.ios/Flutter/FlutterPluginRegistrant;
+			sourceTree = "<group>";
+		};
+		5672F022B69C191F095E408329483239 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				93ABA5F1AC954317A7F6D71AB6D81BC8 /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		577EA4762FD2587391A0E6F6DB6A0EFB /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				5672F022B69C191F095E408329483239 /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		5FC87BEC3FC7879A7758AD3B0F546FCC /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				98F8A7928DCF9746B61EE08CC7D2428C /* .. */,
+			);
+			name = ..;
+			path = "../../../../../../../../.pub-cache/hosted/pub.dev/path_provider_foundation-2.5.1/darwin/path_provider_foundation/Sources";
+			sourceTree = "<group>";
+		};
+		648E10E258324D7A0F06A1554330D8C9 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				0450A17A0023E666BEE1BB57F3FA7CFA /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		6A13E479F90E2383917E08F0BF596D4D /* dev */ = {
+			isa = PBXGroup;
+			children = (
+				E28C1DEB011357B3B3754BAC84407AF8 /* tasco */,
+			);
+			name = dev;
+			path = dev;
+			sourceTree = "<group>";
+		};
+		6D1D7A31D5A45EB2B520576D13337947 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F76D6C838B234F66A071E6292C75D6E9 /* PrivacyInfo.xcprivacy */,
+			);
+			name = Resources;
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		6EFAD1B50F45052FB04DFF8ADCE9E982 /* vcb_module */ = {
+			isa = PBXGroup;
+			children = (
+				D1461C26F6A0908CE96C15C6FDC81861 /* .ios */,
+			);
+			name = vcb_module;
+			path = vcb_module;
+			sourceTree = "<group>";
+		};
+		709EDFC7D730AEC3DFC2347307957BEB /* plugins */ = {
+			isa = PBXGroup;
+			children = (
+				1EB2B4C6B043CF7C1E664C04316B1FCD /* path_provider_foundation */,
+			);
+			name = plugins;
+			path = plugins;
+			sourceTree = "<group>";
+		};
+		71A59BBFE9BC480E8FF4054EC42E9E03 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				A2251C4EE6AA3B8BAE95EE14BA2A6755 /* FlutterPluginRegistrant.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		82D1681F119887AB7EFA1AEC2986D0DD /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				36AFAB697E7B759B656F6C4E0291F3BD /* LICENSE */,
+				2BE3FE0D6A86FEF7A9FECF784EAF3C78 /* path_provider_foundation.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		88CDD8AB4325940A624DFD51A86D436E /* path_provider_foundation */ = {
+			isa = PBXGroup;
+			children = (
+				4A2FB31A86A6AC14D58555C820BD9778 /* messages.g.swift */,
+				290D4F30D5FD7372C369C235EAF2DDDF /* PathProviderPlugin.swift */,
+			);
+			name = path_provider_foundation;
+			path = path_provider_foundation;
+			sourceTree = "<group>";
+		};
+		8AFEE540EB561894B21B05F1544F09AB /* path_provider_foundation */ = {
+			isa = PBXGroup;
+			children = (
+				6D1D7A31D5A45EB2B520576D13337947 /* Resources */,
+			);
+			name = path_provider_foundation;
+			path = path_provider_foundation;
+			sourceTree = "<group>";
+		};
+		8CE4CB7B6ECD05351D3379D767425E3B /* darwin */ = {
+			isa = PBXGroup;
+			children = (
+				C7F451237F0EAD5233DC0574C3D8B84A /* path_provider_foundation */,
+			);
+			name = darwin;
+			path = darwin;
+			sourceTree = "<group>";
+		};
+		8D5A4C1E3C0A924098B49F4238DCA72A /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				9997154EB6411A2E2D333A9FB8BE3E5B /* path_provider_foundation.modulemap */,
+				C34C14BC1D8EF40AD30ADB1C6AA51731 /* path_provider_foundation-dummy.m */,
+				FE0366600FD023A024F3264E26AD5487 /* path_provider_foundation-Info.plist */,
+				156A7D2377B0B8320818AADC0B93B3D8 /* path_provider_foundation-prefix.pch */,
+				35DEA99CAF70CEEC305893A5E8A5C035 /* path_provider_foundation-umbrella.h */,
+				DD811F1DA82ADDDDE1BA5052529584DE /* path_provider_foundation.debug.xcconfig */,
+				FCE046D81439B9AEEC71303084A63679 /* path_provider_foundation.release.xcconfig */,
+				91409DFCDBA6D80284A71903BAA30347 /* ResourceBundle-path_provider_foundation_privacy-path_provider_foundation-Info.plist */,
+			);
+			name = "Support Files";
+			path = "../../../../../../vcb_baking_ios/Pods/Target Support Files/path_provider_foundation";
+			sourceTree = "<group>";
+		};
+		914D84A5FBF2BAF96E4B1C840896634A /* Pods-vcb_baking_ios */ = {
+			isa = PBXGroup;
+			children = (
+				0F8D1E6DF850F9DE7AF18ECB05F29386 /* Pods-vcb_baking_ios.modulemap */,
+				5CD457BFA75E13A896AF1495E113E424 /* Pods-vcb_baking_ios-acknowledgements.markdown */,
+				3392DEADB2DA2419C624F3ECDA8F73A2 /* Pods-vcb_baking_ios-acknowledgements.plist */,
+				0F1416376609C1F97B5C1C8247775ED8 /* Pods-vcb_baking_ios-dummy.m */,
+				1F13168B7B651B6D048E3D241B123A65 /* Pods-vcb_baking_ios-frameworks.sh */,
+				C6930D1E18AA9B31146CE73C7786C86B /* Pods-vcb_baking_ios-Info.plist */,
+				C007F2989EB62E259B3901B16DBEB72C /* Pods-vcb_baking_ios-umbrella.h */,
+				839C5DD59E459882A853A285647FF784 /* Pods-vcb_baking_ios.debug.xcconfig */,
+				80CB10C6139B18AB13F8BA5098381915 /* Pods-vcb_baking_ios.release.xcconfig */,
+			);
+			name = "Pods-vcb_baking_ios";
+			path = "Target Support Files/Pods-vcb_baking_ios";
+			sourceTree = "<group>";
+		};
+		93ABA5F1AC954317A7F6D71AB6D81BC8 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				648E10E258324D7A0F06A1554330D8C9 /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		971DFF26703BBDCDA502D98B427BE5E1 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				8AFEE540EB561894B21B05F1544F09AB /* path_provider_foundation */,
+			);
+			name = Sources;
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		98F8A7928DCF9746B61EE08CC7D2428C /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				366775C90F631E059A1F1567B537761E /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		9B35380EAE6436E3A83B2AEE54E80023 /* path_provider_foundation */ = {
+			isa = PBXGroup;
+			children = (
+				D74DAFB1A2740668CC3F237FDC7C0C1D /* darwin */,
+			);
+			name = path_provider_foundation;
+			path = path_provider_foundation;
+			sourceTree = "<group>";
+		};
+		A221AE27825164B9B6F1E8908FF49F40 /* Flutter */ = {
+			isa = PBXGroup;
+			children = (
+				1FA3D6F69F014AE7D7F5AF6928B926D4 /* Pod */,
+				A62FD519DADD628357E13C6A8CE234DC /* Support Files */,
+			);
+			name = Flutter;
+			path = ../../vcb_module/.ios/Flutter;
+			sourceTree = "<group>";
+		};
+		A62FD519DADD628357E13C6A8CE234DC /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				EC259FB6F83CDAEF19C4FB68D667FC70 /* Flutter.debug.xcconfig */,
+				F2DC6A47AA1D61E049FBC3F9991EA3C4 /* Flutter.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../../../vcb_baking_ios/Pods/Target Support Files/Flutter";
+			sourceTree = "<group>";
+		};
+		B2AE9642FC6EB30EEE5DFE253B7ABC46 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				E0D7EC4F36253B083CA2FC0C1A8D30A5 /* FlutterPluginRegistrant.modulemap */,
+				942BC06D36CC7CE2ABAB9170CE8CFB08 /* FlutterPluginRegistrant-dummy.m */,
+				93EA4A0BEF31A1063F2E4F314073ADB3 /* FlutterPluginRegistrant-Info.plist */,
+				BAD410F3605B3FBEE15985A81C814BE8 /* FlutterPluginRegistrant-prefix.pch */,
+				446421410A383525D10790FF469BD324 /* FlutterPluginRegistrant-umbrella.h */,
+				566009FD3B09D05EF6257C3457A5AB6E /* FlutterPluginRegistrant.debug.xcconfig */,
+				DA7554CDCECA00F1D086A9421E5443F0 /* FlutterPluginRegistrant.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../../../../vcb_baking_ios/Pods/Target Support Files/FlutterPluginRegistrant";
+			sourceTree = "<group>";
+		};
+		B4805B4C388839A5F21D5ECDFEF7106A /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				6A13E479F90E2383917E08F0BF596D4D /* dev */,
+			);
+			name = ..;
+			path = .;
+			sourceTree = "<group>";
+		};
+		BE3114EA6A810B65E3C1C0E572E3055A /* vcb_module */ = {
+			isa = PBXGroup;
+			children = (
+				EB0714420C4A3E522C74033F92A46629 /* .ios */,
+			);
+			name = vcb_module;
+			path = vcb_module;
+			sourceTree = "<group>";
+		};
+		C7F451237F0EAD5233DC0574C3D8B84A /* path_provider_foundation */ = {
+			isa = PBXGroup;
+			children = (
+				26532253FDB114AEC38E17E160762AA4 /* Sources */,
+			);
+			name = path_provider_foundation;
+			path = path_provider_foundation;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				E98DC7E33CABB6E2AC2ED9F6AAE68E6A /* Development Pods */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				4DA4FDB929E7449C86B90A28D00600A0 /* Products */,
+				08803B3B1A75B47A05F6D0B9EF781A07 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D1461C26F6A0908CE96C15C6FDC81861 /* .ios */ = {
+			isa = PBXGroup;
+			children = (
+				33B6CACF1695869C7F2F7099698FF8E7 /* .symlinks */,
+			);
+			name = .ios;
+			path = .ios;
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E4801F62A6B08CD9B5410329F1A18FDE /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D3BB00C56277CE8A46903FB2208B7729 /* path_provider_foundation */ = {
+			isa = PBXGroup;
+			children = (
+				5FC87BEC3FC7879A7758AD3B0F546FCC /* .. */,
+				82D1681F119887AB7EFA1AEC2986D0DD /* Pod */,
+				8D5A4C1E3C0A924098B49F4238DCA72A /* Support Files */,
+			);
+			name = path_provider_foundation;
+			path = ../../vcb_module/.ios/.symlinks/plugins/path_provider_foundation/darwin;
+			sourceTree = "<group>";
+		};
+		D74DAFB1A2740668CC3F237FDC7C0C1D /* darwin */ = {
+			isa = PBXGroup;
+			children = (
+				1E13A44DCE94FC571B697AF13AF76CFE /* path_provider_foundation */,
+			);
+			name = darwin;
+			path = darwin;
+			sourceTree = "<group>";
+		};
+		E28C1DEB011357B3B3754BAC84407AF8 /* tasco */ = {
+			isa = PBXGroup;
+			children = (
+				BE3114EA6A810B65E3C1C0E572E3055A /* vcb_module */,
+			);
+			name = tasco;
+			path = tasco;
+			sourceTree = "<group>";
+		};
+		E4801F62A6B08CD9B5410329F1A18FDE /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		E98DC7E33CABB6E2AC2ED9F6AAE68E6A /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				A221AE27825164B9B6F1E8908FF49F40 /* Flutter */,
+				50A1B0057CF0F70DB47B4980CFED6D16 /* FlutterPluginRegistrant */,
+				D3BB00C56277CE8A46903FB2208B7729 /* path_provider_foundation */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		EB0714420C4A3E522C74033F92A46629 /* .ios */ = {
+			isa = PBXGroup;
+			children = (
+				1937B42CEC90C1290804D4A529C02BA0 /* .symlinks */,
+			);
+			name = .ios;
+			path = .ios;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		1A4A2B9943A7B9BA0EF42303DF873608 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7343EB1DE7629F76320FE6FE8230C609 /* Pods-vcb_baking_ios-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		23C783D83FD7C5663ABFC4251CBD768C /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				586BB635E8B949E49F18A4FBF1DA156A /* path_provider_foundation-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		37E39EAA7AB71E05274388F9341691EC /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3117F0E8D335B569D0C00457E30788EA /* FlutterPluginRegistrant-umbrella.h in Headers */,
+				FCD06BBE4C6C80EEBAB0CE9ADC10F0B5 /* GeneratedPluginRegistrant.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		56F581DDCB0A032454E604885E17AE3C /* path_provider_foundation */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B2E2A95ADDA31881D8E889C423E7C8F0 /* Build configuration list for PBXNativeTarget "path_provider_foundation" */;
+			buildPhases = (
+				23C783D83FD7C5663ABFC4251CBD768C /* Headers */,
+				CB6AB5B7DA3A6D3B11E41F578F1D9C25 /* Sources */,
+				2A22BE3DCE0FDB917F67E41679108823 /* Frameworks */,
+				21599A8A99A72CAC968D521DF7427D15 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F0DE6A48FAFBF35EE0DE25749368839C /* PBXTargetDependency */,
+				1411684A658517EE8F8C397ACD960A35 /* PBXTargetDependency */,
+			);
+			name = path_provider_foundation;
+			productName = path_provider_foundation;
+			productReference = AE157A33FEF959A214796BFF348717F6 /* path_provider_foundation */;
+			productType = "com.apple.product-type.framework";
+		};
+		83DAA8F43D74F8D51203DE23C7C3A3F5 /* FlutterPluginRegistrant */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EBE967270CB0B9897DD75FEB74DCE063 /* Build configuration list for PBXNativeTarget "FlutterPluginRegistrant" */;
+			buildPhases = (
+				37E39EAA7AB71E05274388F9341691EC /* Headers */,
+				6BFF57D85B9B5083D5062E3F7F1A40E0 /* Sources */,
+				FBFF6C9CE2A7EDA45128A3F42B646CAC /* Frameworks */,
+				6A69D6018E41A250CA29203F5E750F32 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				139B3ECA771CFF0B2CEEDBEB056177C7 /* PBXTargetDependency */,
+				C3361B7D8EB6A540DC8A019AA99078C6 /* PBXTargetDependency */,
+			);
+			name = FlutterPluginRegistrant;
+			productName = FlutterPluginRegistrant;
+			productReference = DF7C6EBB9161EEF650EC12B4BB67E628 /* FlutterPluginRegistrant */;
+			productType = "com.apple.product-type.framework";
+		};
+		962DADECA91EE0793EBE9E0013F022FD /* Pods-vcb_baking_ios */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 157A7BED6E56F4673ED939B4B79299AB /* Build configuration list for PBXNativeTarget "Pods-vcb_baking_ios" */;
+			buildPhases = (
+				1A4A2B9943A7B9BA0EF42303DF873608 /* Headers */,
+				40904DC5201452F6CE2B4B5B9FCFA0A6 /* Sources */,
+				7A67C3291D759E96D5B5212BBA1E222D /* Frameworks */,
+				A176804CC35E4FC2B3F28312E8692564 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EF1EC118DDF96522893E72D8024264F7 /* PBXTargetDependency */,
+				E448B4D3D6A1344CA4BEA02E586F1307 /* PBXTargetDependency */,
+				F615173FFB2F30EB05E7E41725CB152F /* PBXTargetDependency */,
+			);
+			name = "Pods-vcb_baking_ios";
+			productName = Pods_vcb_baking_ios;
+			productReference = C946A83507C90AAA55B02CE02B95F886 /* Pods-vcb_baking_ios */;
+			productType = "com.apple.product-type.framework";
+		};
+		CACE6618E7996464E38687E13F67D945 /* path_provider_foundation-path_provider_foundation_privacy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B4A032BE19869CBC697ABA0BA77381CE /* Build configuration list for PBXNativeTarget "path_provider_foundation-path_provider_foundation_privacy" */;
+			buildPhases = (
+				1E8292CBFC1BCDB28E54EC69A6992DA6 /* Sources */,
+				BD1C8AE4509704AAB17EA06308B98472 /* Frameworks */,
+				4AF6B2A439EC232C8BB54055DA2DDA5C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "path_provider_foundation-path_provider_foundation_privacy";
+			productName = path_provider_foundation_privacy;
+			productReference = 3DBD4BADE27F8B91024E4B4B4DD75DB5 /* path_provider_foundation-path_provider_foundation_privacy */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4DA4FDB929E7449C86B90A28D00600A0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1EFDDC32A34D56D411E640A81DCD9E73 /* Flutter */,
+				83DAA8F43D74F8D51203DE23C7C3A3F5 /* FlutterPluginRegistrant */,
+				56F581DDCB0A032454E604885E17AE3C /* path_provider_foundation */,
+				CACE6618E7996464E38687E13F67D945 /* path_provider_foundation-path_provider_foundation_privacy */,
+				962DADECA91EE0793EBE9E0013F022FD /* Pods-vcb_baking_ios */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		21599A8A99A72CAC968D521DF7427D15 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC81E9286B43531C4B59D0C97E09EE46 /* path_provider_foundation-path_provider_foundation_privacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4AF6B2A439EC232C8BB54055DA2DDA5C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4E0EA2B535D9C4E60E2CA79D6B56BA58 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A69D6018E41A250CA29203F5E750F32 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A176804CC35E4FC2B3F28312E8692564 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1E8292CBFC1BCDB28E54EC69A6992DA6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		40904DC5201452F6CE2B4B5B9FCFA0A6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				34C933B1FAACB1FE3C313245D2A17FA6 /* Pods-vcb_baking_ios-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6BFF57D85B9B5083D5062E3F7F1A40E0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A5574446FE851CC05FB5EA28093860D2 /* FlutterPluginRegistrant-dummy.m in Sources */,
+				FF0C2225412F7594C89350BAD67CEC16 /* GeneratedPluginRegistrant.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB6AB5B7DA3A6D3B11E41F578F1D9C25 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF6403090D538D39CE655BFBD4349AC7 /* messages.g.swift in Sources */,
+				9F4B7E73B3D6030AAD822BD03A029900 /* path_provider_foundation-dummy.m in Sources */,
+				39B12017272A0D7B9597220C4E6F511E /* PathProviderPlugin.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		139B3ECA771CFF0B2CEEDBEB056177C7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Flutter;
+			target = 1EFDDC32A34D56D411E640A81DCD9E73 /* Flutter */;
+			targetProxy = 54C3CE8988C37F4F63873834C60A5B7F /* PBXContainerItemProxy */;
+		};
+		1411684A658517EE8F8C397ACD960A35 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "path_provider_foundation-path_provider_foundation_privacy";
+			target = CACE6618E7996464E38687E13F67D945 /* path_provider_foundation-path_provider_foundation_privacy */;
+			targetProxy = 44A3B323CA17DF3A2099D8971D594D7F /* PBXContainerItemProxy */;
+		};
+		C3361B7D8EB6A540DC8A019AA99078C6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = path_provider_foundation;
+			target = 56F581DDCB0A032454E604885E17AE3C /* path_provider_foundation */;
+			targetProxy = 54EAA373EAB8A4CBC09934DFB4F7A010 /* PBXContainerItemProxy */;
+		};
+		E448B4D3D6A1344CA4BEA02E586F1307 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = FlutterPluginRegistrant;
+			target = 83DAA8F43D74F8D51203DE23C7C3A3F5 /* FlutterPluginRegistrant */;
+			targetProxy = 1536190114FF5AF3624F01A5A9E85C56 /* PBXContainerItemProxy */;
+		};
+		EF1EC118DDF96522893E72D8024264F7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Flutter;
+			target = 1EFDDC32A34D56D411E640A81DCD9E73 /* Flutter */;
+			targetProxy = 6F3058F77ADC0C1CCC807212E1F19700 /* PBXContainerItemProxy */;
+		};
+		F0DE6A48FAFBF35EE0DE25749368839C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Flutter;
+			target = 1EFDDC32A34D56D411E640A81DCD9E73 /* Flutter */;
+			targetProxy = 89DF472B0BDCE58F1BE65E89CE77DAD8 /* PBXContainerItemProxy */;
+		};
+		F615173FFB2F30EB05E7E41725CB152F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = path_provider_foundation;
+			target = 56F581DDCB0A032454E604885E17AE3C /* path_provider_foundation */;
+			targetProxy = C89855C1BCEB4E6AD86E647A14815769 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0645D189FA3CCB05FD77CDC5DA8035C1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 839C5DD59E459882A853A285647FF784 /* Pods-vcb_baking_ios.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/Users/hainguyen/Documents/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/Users/hainguyen/Documents/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = "Target Support Files/Pods-vcb_baking_ios/Pods-vcb_baking_ios-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-vcb_baking_ios/Pods-vcb_baking_ios.modulemap";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		22A5D2384D56288F46B47F1E03580F55 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DD811F1DA82ADDDDE1BA5052529584DE /* path_provider_foundation.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/Users/hainguyen/Documents/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/Users/hainguyen/Documents/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				GCC_PREFIX_HEADER = "Target Support Files/path_provider_foundation/path_provider_foundation-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/path_provider_foundation/path_provider_foundation-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MODULEMAP_FILE = "Target Support Files/path_provider_foundation/path_provider_foundation.modulemap";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				PRODUCT_MODULE_NAME = path_provider_foundation;
+				PRODUCT_NAME = path_provider_foundation;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		30E0B9EFD9A5C45D0D351231E81B30B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		326B3A0E512E9B380B3D35C0E0A5D12D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 566009FD3B09D05EF6257C3457A5AB6E /* FlutterPluginRegistrant.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/Users/hainguyen/Documents/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/Users/hainguyen/Documents/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				GCC_PREFIX_HEADER = "Target Support Files/FlutterPluginRegistrant/FlutterPluginRegistrant-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/FlutterPluginRegistrant/FlutterPluginRegistrant-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/FlutterPluginRegistrant/FlutterPluginRegistrant.modulemap";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				PRODUCT_MODULE_NAME = FlutterPluginRegistrant;
+				PRODUCT_NAME = FlutterPluginRegistrant;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		3B51EEE8BF9F31B96A09C660987A460D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 80CB10C6139B18AB13F8BA5098381915 /* Pods-vcb_baking_ios.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/Users/hainguyen/Documents/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/Users/hainguyen/Documents/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = "Target Support Files/Pods-vcb_baking_ios/Pods-vcb_baking_ios-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-vcb_baking_ios/Pods-vcb_baking_ios.modulemap";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		6D232C5D4A022C093197E2FA653DEFFB /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FCE046D81439B9AEEC71303084A63679 /* path_provider_foundation.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_IDENTITY = "-";
+				CODE_SIGNING_REQUIRED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/path_provider_foundation";
+				EXPANDED_CODE_SIGN_IDENTITY = "-";
+				IBSC_MODULE = path_provider_foundation;
+				INFOPLIST_FILE = "Target Support Files/path_provider_foundation/ResourceBundle-path_provider_foundation_privacy-path_provider_foundation-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = path_provider_foundation_privacy;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+		AC4F13C5C47FEA9AAAA01CB62E297E8F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DD811F1DA82ADDDDE1BA5052529584DE /* path_provider_foundation.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_IDENTITY = "-";
+				CODE_SIGNING_REQUIRED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/path_provider_foundation";
+				EXPANDED_CODE_SIGN_IDENTITY = "-";
+				IBSC_MODULE = path_provider_foundation;
+				INFOPLIST_FILE = "Target Support Files/path_provider_foundation/ResourceBundle-path_provider_foundation_privacy-path_provider_foundation-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_NAME = path_provider_foundation_privacy;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		CB3A369004330A68D6CB0D804AE27792 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F2DC6A47AA1D61E049FBC3F9991EA3C4 /* Flutter.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D8D83461AC915BEDCB4A478E1E489628 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = EC259FB6F83CDAEF19C4FB68D667FC70 /* Flutter.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E64EE67B0045A356D504701132E3CD7D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FCE046D81439B9AEEC71303084A63679 /* path_provider_foundation.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/Users/hainguyen/Documents/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/Users/hainguyen/Documents/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				GCC_PREFIX_HEADER = "Target Support Files/path_provider_foundation/path_provider_foundation-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/path_provider_foundation/path_provider_foundation-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MODULEMAP_FILE = "Target Support Files/path_provider_foundation/path_provider_foundation.modulemap";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				PRODUCT_MODULE_NAME = path_provider_foundation;
+				PRODUCT_NAME = path_provider_foundation;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		F4FF6A0D1970CA9705974E3CB2134802 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		FA82377B3763CE37F4BEF206F11633EF /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DA7554CDCECA00F1D086A9421E5443F0 /* FlutterPluginRegistrant.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/Users/hainguyen/Documents/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/Users/hainguyen/Documents/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				GCC_PREFIX_HEADER = "Target Support Files/FlutterPluginRegistrant/FlutterPluginRegistrant-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/FlutterPluginRegistrant/FlutterPluginRegistrant-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/FlutterPluginRegistrant/FlutterPluginRegistrant.modulemap";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				PRODUCT_MODULE_NAME = FlutterPluginRegistrant;
+				PRODUCT_NAME = FlutterPluginRegistrant;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		157A7BED6E56F4673ED939B4B79299AB /* Build configuration list for PBXNativeTarget "Pods-vcb_baking_ios" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0645D189FA3CCB05FD77CDC5DA8035C1 /* Debug */,
+				3B51EEE8BF9F31B96A09C660987A460D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F4FF6A0D1970CA9705974E3CB2134802 /* Debug */,
+				30E0B9EFD9A5C45D0D351231E81B30B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B26E11467D023FA6CDCE36F75198812F /* Build configuration list for PBXAggregateTarget "Flutter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D8D83461AC915BEDCB4A478E1E489628 /* Debug */,
+				CB3A369004330A68D6CB0D804AE27792 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B2E2A95ADDA31881D8E889C423E7C8F0 /* Build configuration list for PBXNativeTarget "path_provider_foundation" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				22A5D2384D56288F46B47F1E03580F55 /* Debug */,
+				E64EE67B0045A356D504701132E3CD7D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B4A032BE19869CBC697ABA0BA77381CE /* Build configuration list for PBXNativeTarget "path_provider_foundation-path_provider_foundation_privacy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC4F13C5C47FEA9AAAA01CB62E297E8F /* Debug */,
+				6D232C5D4A022C093197E2FA653DEFFB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EBE967270CB0B9897DD75FEB74DCE063 /* Build configuration list for PBXNativeTarget "FlutterPluginRegistrant" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				326B3A0E512E9B380B3D35C0E0A5D12D /* Debug */,
+				FA82377B3763CE37F4BEF206F11633EF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}
